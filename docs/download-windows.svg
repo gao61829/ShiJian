@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="48" viewBox="0 0 256 48" role="img" aria-labelledby="title">
+  <title id="title">下载 Windows 版 EXE</title>
+  <rect width="256" height="48" rx="9" fill="#007669"/>
+  <g stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M28 14v13m-5.5-5.5L28 27l5.5-5.5M19 27v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/>
+  </g>
+  <path d="M195 13v22" stroke="#fff" stroke-opacity=".35"/>
+  <g font-family="Segoe UI, Microsoft YaHei UI, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="600" text-anchor="middle" fill="#fff">
+    <text x="115" y="30" font-size="16">下载 Windows 版</text>
+    <text x="225" y="29" font-size="14" letter-spacing=".6">EXE</text>
+  </g>
+</svg>

@@ -1,6 +1,14 @@
 # 拾剪 1.2
 
-Windows 轻量本地截图和剪贴板历史。面向 x64 Windows 10 / 11，已在 Windows 11 x64 构建 26300 测试。直接双击 [ShiJian.exe](dist/ShiJian.exe) 运行，详细说明见 [中文使用说明](dist/使用说明.txt)。
+轻量的 Windows 截图与剪贴板工具。支持本地搜索、一键复制和图片拖放。
+
+[![下载 Windows 版 EXE](docs/download-windows.svg)](https://github.com/gao61829/ShiJian/releases/latest/download/ShiJian.exe)
+
+适用于 **Windows 10 / 11（x64）**。双击 [ShiJian.exe](https://github.com/gao61829/ShiJian/releases/latest/download/ShiJian.exe) 即可运行，无需安装。
+
+[便携 ZIP（含说明）](https://github.com/gao61829/ShiJian/releases/latest/download/ShiJian-Windows-x64.zip) · [所有版本](https://github.com/gao61829/ShiJian/releases) · [使用说明](dist/使用说明.txt)
+
+## 快速使用
 
 按 **Ctrl + Alt + V** 打开拾剪。点 **文字** 或按 **Ctrl + 3** 查看文字剪贴板。滚轮、触控板、滚动条或在文字上按住鼠标上下拖动都能浏览。收起再唤出时会记住本次运行中选择的分类，回到该分类最新一条。重新启动程序时默认显示全部。
 
