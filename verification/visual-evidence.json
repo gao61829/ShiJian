@@ -1,0 +1,748 @@
+{
+  "schemaVersion": "uizze.visual-evidence.v1",
+  "platform": "windows",
+  "comparison": "existing-system",
+  "scope": "Windows 11 x64 build 26300。Win32 原生客户区、中文控件及合成数据。按 Windows 界面惯例和操作目标检查，无生成式目标图。使用 WM_PRINTCLIENT 按原生控件坐标合成客户区，不含系统标题栏和任务栏。",
+  "sources": [
+    {
+      "path": "../assets/app.ico",
+      "sha256": "ed99eccf15808fdc89b4943cfed0be82c9b3490fb9645562e42ac245cd2249d9"
+    },
+    {
+      "path": "../assets/app.manifest",
+      "sha256": "280afaaf9b504c5ea6f3019c00ddbffc96829d3e89d0c642a644badd453b49b5"
+    },
+    {
+      "path": "../assets/app.rc",
+      "sha256": "ccccf89975fcf63aaddbbf8b10e420a5777f3f3e939c58148fa7d2db66d87495"
+    },
+    {
+      "path": "../assets/icon.py",
+      "sha256": "96669b8a037a77759609fa76cc72e3813a2aa28f0c6b1797de0b35e86bb2a7bb"
+    },
+    {
+      "path": "../build.ps1",
+      "sha256": "31e2d5c068828f0850e866729a23f3a7a23ecd854b4e39b679583b7d37e55b22"
+    },
+    {
+      "path": "../dist/ShiJian.exe",
+      "sha256": "c45ef0bd5795c0ed7089fac8b6d2c33729683a9a3481ccb3b1aa8a9364c65d3f"
+    },
+    {
+      "path": "../src/actions.inl",
+      "sha256": "3777837f82be8e2f970e0bcfa4173873533d2fc21a6820a2f8800dc4e4f9be3f"
+    },
+    {
+      "path": "../src/app.hpp",
+      "sha256": "f93e8fd63ca1de417457769ed1a7b75a32dd00e8ae353f102bba0f63a30acaee"
+    },
+    {
+      "path": "../src/clipboard.hpp",
+      "sha256": "f06168722afeb9f4636c9841acc4d51cdfd1480e4059a5ac51df08fa2efa86c3"
+    },
+    {
+      "path": "../src/common.hpp",
+      "sha256": "0ee43c15bb391aaa666cf9f5bee0dd9703fe62a703bacadbe375a7b9e21a839f"
+    },
+    {
+      "path": "../src/database.hpp",
+      "sha256": "92464047c6b2d3541ac1fee1369a6372f1ac86fa4a2eb7cfcc9f97e699c433f2"
+    },
+    {
+      "path": "../src/drag.hpp",
+      "sha256": "bd73737ba1b1d1f93dd8755ef7b4ce0a92b3422865a66c744e78d6c09f16afd6"
+    },
+    {
+      "path": "../src/drag.inl",
+      "sha256": "589497bbfc4f46c18bdb6b2262652443665ee06f5e2a07bb9795e35d125cd9c9"
+    },
+    {
+      "path": "../src/history.hpp",
+      "sha256": "406cf6de82564526e57cbbd9efeda8cf9623db9882f0c6a08abc1041577a1012"
+    },
+    {
+      "path": "../src/library.inl",
+      "sha256": "2f045de4584e0bea48cc3c9d848940e1a36bb37dd216a84f75240b341921cd61"
+    },
+    {
+      "path": "../src/main.cpp",
+      "sha256": "f63e40b0af4a561a48390c4e69120bf2c895139d4be008c0531cad37b54f03c8"
+    },
+    {
+      "path": "../src/paint.hpp",
+      "sha256": "4801a5532942713a3af3edce5ffe1b976fac7cba64ea13ed0490e4efc8ebd454"
+    },
+    {
+      "path": "../src/pictures.hpp",
+      "sha256": "c6b7eb7f3a5f66622750ce2ab69bed22c69dbb1c7f49188a5a814dc60d35a202"
+    },
+    {
+      "path": "../src/stream.inl",
+      "sha256": "824ebd5c3b31701b09f97a5f803eba6c3c830fd99d9ffa01fe88bf1db73322f8"
+    },
+    {
+      "path": "../src/view.inl",
+      "sha256": "7c20d5e77d92d3c228d54847b5e42f1de6aaee539bfa2cbb77e3b69aeeaa2dd5"
+    },
+    {
+      "path": "../src/window.inl",
+      "sha256": "87c20abce89e5bb76462a65977557e56ac46fd13677159909c9914c3eea84b68"
+    },
+    {
+      "path": "../src/winsqlite3.def",
+      "sha256": "1f453f7fe908666ab410c7d70e7d542a1f92d0543c4d3cd0401694c981e2293c"
+    },
+    {
+      "path": "../src/worker.hpp",
+      "sha256": "e03f38a4d8dcd7a2d3d4a96fc7220f1c1c1fdcd6f676312dc364fb028bd9bbc5"
+    },
+    {
+      "path": "../tests/core.cpp",
+      "sha256": "c34acd7465858f904efa59fa5dd8eb1a870ef040006fab6681b65fe48d53697a"
+    },
+    {
+      "path": "../tests/drag.inl",
+      "sha256": "9bdea6e4ac36e2e9153c50de8b6bcedef3e572829ba2b48d54aac7fec798a1a6"
+    },
+    {
+      "path": "../tests/evidence.py",
+      "sha256": "14aca030dc9cdc90c6f627730bf4ffcdcfd65af43f94974aa16ec59790180c23"
+    },
+    {
+      "path": "../tests/fixtures.py",
+      "sha256": "f50f86ac411d9d17bc7928709492b87f2c439daf5142c0da431003e2ca440af4"
+    },
+    {
+      "path": "../tests/stream.inl",
+      "sha256": "4ca5d038b948870f704f7553ac64385e58a239b2e04de37bab3a930a5053bd7b"
+    },
+    {
+      "path": "../tests/ui.cpp",
+      "sha256": "7a38673301ebdb42f85731d9552c9956fc71f11ef08fb2ee2fb9a86627128439"
+    },
+    {
+      "path": "checks.txt",
+      "sha256": "e71e0064eac8502b87c334c5504213f297c6ee5cf0a94a581d896c1a044037ac"
+    },
+    {
+      "path": "../verify.ps1",
+      "sha256": "78bb896f0187f4df66aa37fb92ab342b7de0495046c621ab4ace503c9c2d1e08"
+    }
+  ],
+  "requiredChecks": [
+    {
+      "id": "history",
+      "kind": "interaction"
+    },
+    {
+      "id": "text",
+      "kind": "interaction"
+    },
+    {
+      "id": "copied",
+      "kind": "interaction"
+    },
+    {
+      "id": "text-narrow",
+      "kind": "interaction"
+    },
+    {
+      "id": "scrolled",
+      "kind": "interaction"
+    },
+    {
+      "id": "text-hidpi",
+      "kind": "interaction"
+    },
+    {
+      "id": "reading",
+      "kind": "interaction"
+    },
+    {
+      "id": "search",
+      "kind": "interaction"
+    },
+    {
+      "id": "deep-search",
+      "kind": "interaction"
+    },
+    {
+      "id": "long-match",
+      "kind": "interaction"
+    },
+    {
+      "id": "no-match",
+      "kind": "interaction"
+    },
+    {
+      "id": "favorites",
+      "kind": "interaction"
+    },
+    {
+      "id": "images",
+      "kind": "interaction"
+    },
+    {
+      "id": "images-narrow",
+      "kind": "interaction"
+    },
+    {
+      "id": "compact",
+      "kind": "interaction"
+    },
+    {
+      "id": "hidpi",
+      "kind": "interaction"
+    },
+    {
+      "id": "zoom",
+      "kind": "interaction"
+    },
+    {
+      "id": "paused",
+      "kind": "interaction"
+    },
+    {
+      "id": "invalid",
+      "kind": "interaction"
+    },
+    {
+      "id": "recovered",
+      "kind": "interaction"
+    },
+    {
+      "id": "empty",
+      "kind": "interaction"
+    }
+  ],
+  "checks": [
+    {
+      "id": "history",
+      "status": "pass",
+      "state": "全部",
+      "observed": "图片和文字在同一个全宽滚动区中展示，操作图标在右侧对齐。",
+      "steps": [
+        "载入五张图片和六段文字",
+        "等待可见缩略图",
+        "从第一行拖出图片并单击打开预览"
+      ],
+      "environment": {
+        "kind": "device",
+        "name": "Windows 11 x64 26300 / Win32 isolated desktop",
+        "width": 884,
+        "height": 574,
+        "dpi": 96
+      },
+      "artifacts": [
+        {
+          "path": "history.png",
+          "sha256": "39ca494c45bae46b7128b5b24e69e4ec7ca1aeb109cfea3774930ee6c0b457d3",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "text",
+      "status": "pass",
+      "state": "文字剪贴板",
+      "observed": "单栏同时显示多条正文，长文有全文入口，右侧有删除及复制图标。",
+      "steps": [
+        "切换到文字页",
+        "确认图片列表和阅读器已隐藏",
+        "检查首条为三行摘要"
+      ],
+      "environment": {
+        "kind": "device",
+        "name": "Windows 11 x64 26300 / Win32 isolated desktop",
+        "width": 884,
+        "height": 574,
+        "dpi": 96
+      },
+      "artifacts": [
+        {
+          "path": "text.png",
+          "sha256": "b70cef587dcb7b1c5be68136a8f1bcef8f8618a16db5d16cdf65e36d656a5317",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "copied",
+      "status": "pass",
+      "state": "原位复制",
+      "observed": "第三条的复制图标变为对勾，窗口仍在原处。",
+      "steps": [
+        "单击第三条右侧复制图标",
+        "读取隔离剪贴板",
+        "核对完整原文和当前行"
+      ],
+      "environment": {
+        "kind": "device",
+        "name": "Windows 11 x64 26300 / Win32 isolated desktop",
+        "width": 884,
+        "height": 574,
+        "dpi": 96
+      },
+      "artifacts": [
+        {
+          "path": "copied.png",
+          "sha256": "7c2db551c9e67049ac09a17593d0477cb5d50b9e1299c4e33904379db4e92581",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "text-narrow",
+      "status": "pass",
+      "state": "窄窗口文字",
+      "observed": "搜索框独占第二行，正文自动换行，星标移到时间一侧。",
+      "steps": [
+        "将窗口缩至 408 × 510",
+        "选中第一条",
+        "检查可见行与操作位置"
+      ],
+      "environment": {
+        "kind": "device",
+        "name": "Windows 11 x64 26300 / Win32 isolated desktop",
+        "width": 408,
+        "height": 510,
+        "dpi": 96
+      },
+      "artifacts": [
+        {
+          "path": "text-narrow.png",
+          "sha256": "c6c2d8ed27b06f3d756f00d24f6238a114a017fb3d21c3b84484a21bffcecba5",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "scrolled",
+      "status": "pass",
+      "state": "拖动浏览",
+      "observed": "顶部的文字随列表滚出，导航和搜索框固定，右侧滑块下移。",
+      "steps": [
+        "从第三条的复制图标按下",
+        "向上移动 93 像素后松开",
+        "核对滚动量和剪贴板序列号"
+      ],
+      "environment": {
+        "kind": "device",
+        "name": "Windows 11 x64 26300 / Win32 isolated desktop",
+        "width": 408,
+        "height": 510,
+        "dpi": 96
+      },
+      "artifacts": [
+        {
+          "path": "scrolled.png",
+          "sha256": "e4ce3637bff0e57bd3789ded5529a66fe912566bf10b1e0b597c9cbcb8bd98e4",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "text-hidpi",
+      "status": "pass",
+      "state": "150% 文字布局",
+      "observed": "正文、时间、全文和图标按相同比例放大，文字没有盖住操作。",
+      "steps": [
+        "更改布局至 144 DPI",
+        "切回首条",
+        "检查 1326 × 861 客户区"
+      ],
+      "environment": {
+        "kind": "device",
+        "name": "Windows 11 x64 26300 / Win32 isolated desktop",
+        "width": 1326,
+        "height": 861,
+        "dpi": 144
+      },
+      "artifacts": [
+        {
+          "path": "text-hidpi.png",
+          "sha256": "29af723cdc5a8e544981df7456019c503b42ed5b5a9fa0e893a1d4311cdd3c72",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "status": "pass",
+      "state": "全文阅读",
+      "observed": "正文保留空行，右下角可以整段复制，左上角可以返回。",
+      "steps": [
+        "点击第一条的全文",
+        "核对首尾文字",
+        "按 Esc 回到原位置"
+      ],
+      "environment": {
+        "kind": "device",
+        "name": "Windows 11 x64 26300 / Win32 isolated desktop",
+        "width": 884,
+        "height": 574,
+        "dpi": 96
+      },
+      "artifacts": [
+        {
+          "path": "reading.png",
+          "sha256": "deb9bf875adfb9bcbb021c704f7e0c687a5db5af869eeaae9b4cc413846a3225",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "search",
+      "status": "pass",
+      "state": "中文查询",
+      "observed": "匹配的中文已标色，只保留一条结果，清空按钮可用。",
+      "steps": [
+        "输入“读书”",
+        "等待筛选",
+        "单击复制并核对隔离剪贴板中的整段文字"
+      ],
+      "environment": {
+        "kind": "device",
+        "name": "Windows 11 x64 26300 / Win32 isolated desktop",
+        "width": 884,
+        "height": 574,
+        "dpi": 96
+      },
+      "artifacts": [
+        {
+          "path": "search.png",
+          "sha256": "7b6dbfe56e24085099594768b98197e1991f6119aaced0306e394934c3fc61e2",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "deep-search",
+      "status": "pass",
+      "state": "摘要以外的匹配",
+      "observed": "被折叠的第四行出现在摘要中，省略号、关键词和全文入口可见。",
+      "steps": [
+        "复制一段四行样本文字",
+        "搜索“收尾测试”",
+        "打开全文并核对选区"
+      ],
+      "environment": {
+        "kind": "device",
+        "name": "Windows 11 x64 26300 / Win32 isolated desktop",
+        "width": 884,
+        "height": 574,
+        "dpi": 96
+      },
+      "artifacts": [
+        {
+          "path": "deep-search.png",
+          "sha256": "4086783a8d5f0cb3c9a9ac6025f93d619e890caf825fd561730aa0aa3f856477",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "long-match",
+      "status": "pass",
+      "state": "长文定位",
+      "observed": "全文自动滚动至末尾，关键词处于可见区域且已选中。",
+      "steps": [
+        "收录 36000 个汉字及末行关键词",
+        "搜索“检索终点”",
+        "打开全文并检查选区、行号和显示坐标"
+      ],
+      "environment": {
+        "kind": "device",
+        "name": "Windows 11 x64 26300 / Win32 isolated desktop",
+        "width": 884,
+        "height": 574,
+        "dpi": 96
+      },
+      "artifacts": [
+        {
+          "path": "long-match.png",
+          "sha256": "ef84edfb1a68260a3836ca5972b8718afd338383fa43aa4df532c5fd16527152",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "no-match",
+      "status": "pass",
+      "state": "无搜索结果",
+      "observed": "结果数为零，无上次选中内容或复制按钮残留。",
+      "steps": [
+        "输入不存在的关键词",
+        "检查空结果",
+        "按 Esc 恢复列表"
+      ],
+      "environment": {
+        "kind": "device",
+        "name": "Windows 11 x64 26300 / Win32 isolated desktop",
+        "width": 884,
+        "height": 574,
+        "dpi": 96
+      },
+      "artifacts": [
+        {
+          "path": "no-match.png",
+          "sha256": "9844dd558cfe26acc49d9ed61a0072ab62e7758afb8da28f71e742acd605a6cd",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "favorites",
+      "status": "pass",
+      "state": "收藏",
+      "observed": "已收藏的文字和图片按时间排列，星标可用。",
+      "steps": [
+        "切到收藏",
+        "核对两条带星标记录",
+        "取消文字收藏并确认列表更新"
+      ],
+      "environment": {
+        "kind": "device",
+        "name": "Windows 11 x64 26300 / Win32 isolated desktop",
+        "width": 884,
+        "height": 574,
+        "dpi": 96
+      },
+      "artifacts": [
+        {
+          "path": "favorites.png",
+          "sha256": "13daf719ad32db9c4a5daf6bc6c41a38af60db5fa120f61244c4a44942fb5a47",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "images",
+      "status": "pass",
+      "state": "图片",
+      "observed": "缩略图、选中图片、文件信息和常用操作可见。",
+      "steps": [
+        "切到图片",
+        "等待预览完成",
+        "从缩略图和预览处拖出图片"
+      ],
+      "environment": {
+        "kind": "device",
+        "name": "Windows 11 x64 26300 / Win32 isolated desktop",
+        "width": 884,
+        "height": 574,
+        "dpi": 96
+      },
+      "artifacts": [
+        {
+          "path": "images.png",
+          "sha256": "66f617937eb7c2edaeb9e4125e0b62809f40e289527cbf09194fbeae82e77589",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "images-narrow",
+      "status": "pass",
+      "state": "窄窗口图片",
+      "observed": "窄栏只保留缩略图，右侧显示完整预览和操作，文件定位折叠为图标。",
+      "steps": [
+        "将图片页缩至 408 × 510",
+        "等待解码完成",
+        "检查控件边界"
+      ],
+      "environment": {
+        "kind": "device",
+        "name": "Windows 11 x64 26300 / Win32 isolated desktop",
+        "width": 408,
+        "height": 510,
+        "dpi": 96
+      },
+      "artifacts": [
+        {
+          "path": "images-narrow.png",
+          "sha256": "c969b44322b17caff9f387f69a400e220db06997cbc80dc94cfff6e354ac67a0",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "compact",
+      "status": "pass",
+      "state": "小窗口",
+      "observed": "窄栏文字按需省略，预览、文件定位、放大、复制均在客户区内。",
+      "steps": [
+        "切换到图片",
+        "缩小至 678 × 432"
+      ],
+      "environment": {
+        "kind": "device",
+        "name": "Windows 11 x64 26300 / Win32 isolated desktop",
+        "width": 678,
+        "height": 432,
+        "dpi": 96
+      },
+      "artifacts": [
+        {
+          "path": "compact.png",
+          "sha256": "ae684d67d66e4e6a462b5f28c8e5cd152280fc4b5bb75555b10262ac4eb4013b",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "hidpi",
+      "status": "pass",
+      "state": "高 DPI 布局",
+      "observed": "150% 逻辑布局下的标签、主按钮和缩略图无重叠。",
+      "steps": [
+        "按 144 DPI 重建字体和布局",
+        "将客户区设为 1326 × 861"
+      ],
+      "environment": {
+        "kind": "device",
+        "name": "Windows 11 x64 26300 / Win32 isolated desktop",
+        "width": 1326,
+        "height": 861,
+        "dpi": 144
+      },
+      "artifacts": [
+        {
+          "path": "hidpi.png",
+          "sha256": "5ae6990423d57e8ac623a76e2d895bce51808943bb1a3a662661f7189b5fbbc0",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "zoom",
+      "status": "pass",
+      "state": "大图查看",
+      "observed": "缩放比例、返回入口与复制按钮可见，图片占据主要空间。",
+      "steps": [
+        "展开图片",
+        "缩放和平移",
+        "用 Esc 返回"
+      ],
+      "environment": {
+        "kind": "device",
+        "name": "Windows 11 x64 26300 / Win32 isolated desktop",
+        "width": 884,
+        "height": 574,
+        "dpi": 96
+      },
+      "artifacts": [
+        {
+          "path": "zoom.png",
+          "sha256": "b2f0d8d654698fac5212573ac241014839d6fabc50d6827d88cff1815c96437a",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "paused",
+      "status": "pass",
+      "state": "暂停",
+      "observed": "顶部状态改为已暂停，原记录仍可检索和查看。",
+      "steps": [
+        "点击记录状态",
+        "确认已暂停",
+        "恢复后验证无暂停期间的记录"
+      ],
+      "environment": {
+        "kind": "device",
+        "name": "Windows 11 x64 26300 / Win32 isolated desktop",
+        "width": 884,
+        "height": 574,
+        "dpi": 96
+      },
+      "artifacts": [
+        {
+          "path": "paused.png",
+          "sha256": "8b66bf8cbcd13e40a3a68baaa0c1c071497b5a180812df793664199979a6d27f",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "invalid",
+      "status": "pass",
+      "state": "图片未写完",
+      "observed": "读取失败明确提示原因，原图所在目录和重新读取入口可见。",
+      "steps": [
+        "在样本目录生成未写完的 PNG",
+        "等候文件变更通知",
+        "重试读取"
+      ],
+      "environment": {
+        "kind": "device",
+        "name": "Windows 11 x64 26300 / Win32 isolated desktop",
+        "width": 884,
+        "height": 574,
+        "dpi": 96
+      },
+      "artifacts": [
+        {
+          "path": "invalid.png",
+          "sha256": "11dc233f5648dc68e78a233edd34b69c0eaf0d6b0f4a5cf39c3c0d5f44c699a5",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "recovered",
+      "status": "pass",
+      "state": "图片写完并刷新",
+      "observed": "同一项重新显示缩略图、尺寸、地图内容和复制图片动作。",
+      "steps": [
+        "用有效的 PNG 完成写入",
+        "等待目录通知刷新",
+        "核对宽度和按钮"
+      ],
+      "environment": {
+        "kind": "device",
+        "name": "Windows 11 x64 26300 / Win32 isolated desktop",
+        "width": 884,
+        "height": 574,
+        "dpi": 96
+      },
+      "artifacts": [
+        {
+          "path": "recovered.png",
+          "sha256": "9a628b47dc626d7eff3fed519d979de5e4b871d8f47ca5347bfb7047c1ea685f",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "empty",
+      "status": "pass",
+      "state": "空目录首次启动",
+      "observed": "空列表给出截图和复制方法，没有虚构的历史记录。",
+      "steps": [
+        "以新数据库和空截图目录启动",
+        "检查零条记录及空态文案"
+      ],
+      "environment": {
+        "kind": "device",
+        "name": "Windows 11 x64 26300 / Win32 isolated desktop",
+        "width": 884,
+        "height": 574,
+        "dpi": 96
+      },
+      "artifacts": [
+        {
+          "path": "empty.png",
+          "sha256": "4fa73cd5b4389928b79836a2b8f390dfc132584612b893a56cbe81db526411ba",
+          "kind": "image"
+        }
+      ]
+    }
+  ],
+  "unresolved": [],
+  "limitations": [
+    "未实测触摸屏手势、系统托盘点击、登录启动、实体鼠标跨窗口拖放、第三方应用接收或焦点恢复。",
+    "高 DPI 由布局函数指定 144 DPI，未切换物理显示器。",
+    "通用校验器只接受 web、iOS、Android 平台，Windows 由本地脚本核验尺寸、项目文件哈希与图像完整性。"
+  ]
+}

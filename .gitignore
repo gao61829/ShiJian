@@ -1,0 +1,23 @@
+/build/
+/dist/*.zip
+/ShiJian-*-source.zip
+/SHA256SUMS.txt
+
+# Local history, temporary image exports and developer files
+*.sqlite*
+*.db
+*.db-*
+DragCache/
+*.pdb
+*.log
+__pycache__/
+.vs/
+*.user
+
+# Local configuration and credentials
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12

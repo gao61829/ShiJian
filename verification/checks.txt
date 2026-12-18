@@ -1,0 +1,71 @@
+﻿## python tests/fixtures.py
+Windows 10.0.26300.0 x64
+Release bytes: 361984
+Release SHA-256: C45EF0BD5795C0ED7089FAC8B6D2C33729683A9A3481CCB3B1AA8A9364C65D3F
+System imports: winsqlite3.dll, ADVAPI32.dll, bcrypt.dll, COMCTL32.dll, comdlg32.dll, CRYPT32.dll, dwmapi.dll, GDI32.dll, gdiplus.dll, IMM32.dll, KERNEL32.dll, msvcrt.dll, ole32.dll, SHELL32.dll, SHLWAPI.dll, USER32.dll
+## .\build\core.exe 
+Read-only system folder: 549 files in 0 ms, unavailable=0
+Metadata only: working set 10.26 MiB; private commit 1.90 MiB
+200 commits 797 ms, 200-item list 78 ms
+After synthetic history tests: working set 13.96 MiB; private commit 2.62 MiB
+PASS 41 checks
+## .\build\core.exe clipboard
+Isolated window station: clipboard + notification checks OK
+PASS 25 checks
+## .\build\ui-tests.exe hotkeys
+Hotkey 0: unavailable (1409)
+Hotkey 1: available, conflict and immediate release verified
+Hotkey 2: available, conflict and immediate release verified
+PASS 6 hotkey assertions
+## .\build\ui-tests.exe 
+Rendered 884x574 (dpi 96)
+Rendered 884x574 (dpi 96)
+Windows filesystem drop accepted original 1200 x 740 and kept source
+Repeated source drag: GDI 72 -> 72, USER 31 -> 32
+Original files: preview, thumbnail, zoom, selection stability, copy-only and cancellation OK
+Rendered 884x574 (dpi 96)
+Rendered 884x574 (dpi 96)
+Rendered 884x574 (dpi 96)
+Rendered 884x574 (dpi 96)
+Rendered 408x510 (dpi 96)
+Rendered 408x510 (dpi 96)
+Rendered 1326x861 (dpi 144)
+Full-width clipboard: text lines, full reader, direct copy, drag scroll, scrollbar and DPI OK
+Rendered 884x574 (dpi 96)
+Rendered 884x574 (dpi 96)
+Rendered 884x574 (dpi 96)
+Rendered 678x432 (dpi 96)
+Rendered 408x510 (dpi 96)
+Rendered 1326x861 (dpi 144)
+Rendered 884x574 (dpi 96)
+Rendered 884x574 (dpi 96)
+Rendered 884x574 (dpi 96)
+Windows DoDragDrop cancellation: no clipboard change or leftover export
+Windows filesystem drop accepted original 1200 x 740 and kept source
+Clipboard-only drag: original PNG/DIB, delayed read, cancellation, expiry and missing-path fallback OK
+Rendered 884x574 (dpi 96)
+Long match: selection 36015 .. 36019, edit length 36019, first visible 716 / 736 lines
+Rendered 884x574 (dpi 96)
+Keyboard preview, tab restoration and deep search in 36,000-character text OK
+Text actions: safe refresh, cancel/delete, exact multiline copy, fast reuse, feedback reset and paging OK
+Rendered 884x574 (dpi 96)
+PASS 1090 assertions
+## .\build\ui-tests.exe bench
+Initialized, panel hidden: ws=13.80 MiB private=3.03 MiB peak=13.80 MiB gdi=26 user=28
+549 files + 200 text: board 125 ms, visible thumbnails 172 ms
+Mixed board ready: ws=15.93 MiB private=3.30 MiB peak=16.02 MiB gdi=26 user=29
+200 text clips, 18 child controls: layout 3.29 ms; 240 wheel events with 30 renders 100.36 ms
+Text board after 240 wheel events: ws=16.21 MiB private=3.41 MiB peak=16.27 MiB gdi=28 user=30
+After scrolling: ws=17.42 MiB private=4.61 MiB peak=17.50 MiB gdi=28 user=29
+Thumbnails: 32
+4K fit to panel: ws=17.95 MiB private=5.13 MiB peak=18.15 MiB gdi=28 user=29
+4K expanded, fit: ws=19.11 MiB private=6.28 MiB peak=19.28 MiB gdi=28 user=28
+4K at 100%: ws=49.59 MiB private=36.82 MiB peak=50.84 MiB gdi=28 user=28
+4K back to fit: ws=19.11 MiB private=6.28 MiB peak=50.91 MiB gdi=28 user=28
+Hidden after zoom: ws=15.96 MiB private=2.97 MiB peak=50.91 MiB gdi=28 user=28
+Hidden after 8 more cycles: ws=16.14 MiB private=3.20 MiB peak=50.91 MiB gdi=28 user=29
+Idle wait=3000 ms, messages=6, process CPU=0.000 ms
+Hidden after 12 file-only 4K drags: ws=22.52 MiB private=6.18 MiB peak=50.91 MiB gdi=66 user=29
+Hidden with 4K DIB on isolated clipboard: ws=54.79 MiB private=38.46 MiB peak=87.00 MiB gdi=66 user=30
+Hidden after replacing 4K clipboard with text: ws=23.21 MiB private=6.78 MiB peak=87.00 MiB gdi=66 user=30
+PASS 776 assertions

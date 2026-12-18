@@ -1,0 +1,28 @@
+#pragma code_page(65001)
+#include <windows.h>
+1 ICON "assets/app.ico"
+1 RT_MANIFEST "assets/app.manifest"
+1 VERSIONINFO
+FILEVERSION 1,2,0,0
+PRODUCTVERSION 1,2,0,0
+FILEFLAGSMASK 0x3fL
+FILEOS 0x40004L
+FILETYPE 1
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404b0"
+        BEGIN
+            VALUE "FileDescription", "拾剪 · 截图与剪贴板\0"
+            VALUE "FileVersion", "1.2.0\0"
+            VALUE "InternalName", "ShiJian\0"
+            VALUE "OriginalFilename", "ShiJian.exe\0"
+            VALUE "ProductName", "拾剪\0"
+            VALUE "ProductVersion", "1.2.0\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x804, 1200
+    END
+END

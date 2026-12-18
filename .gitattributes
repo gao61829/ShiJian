@@ -1,0 +1,8 @@
+# Preserve the byte content of the files hashed by tests/evidence.py.
+* text=auto eol=lf
+*.png binary
+*.ico binary
+*.exe binary
+*.zip binary
+*.txt -text diff
+verification/visual-evidence.json -text diff
